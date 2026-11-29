@@ -3,8 +3,8 @@
     "name": "Argentina",
     "slug": "argentina",
     "file": "epg_argentina.json",
-    "count": 218,
-    "updated": "28-11-0026",
+    "count": 219,
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -12,14 +12,14 @@
     "slug": "barbados",
     "file": "epg_barbados.json",
     "count": 60,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
     "name": "Bolivia",
     "slug": "bolivia",
     "file": "epg_bolivia.json",
-    "count": 121,
+    "count": 117,
     "updated": "28-11-0026",
     "external": false
   },
@@ -28,15 +28,15 @@
     "slug": "brazil",
     "file": "epg_brazil.json",
     "count": 516,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
     "name": "Canada",
     "slug": "canada",
     "file": "epg_canada.json",
-    "count": 979,
-    "updated": "27-11-0026",
+    "count": 949,
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -44,7 +44,7 @@
     "slug": "chile",
     "file": "epg_chile.json",
     "count": 252,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -52,7 +52,7 @@
     "slug": "colombia",
     "file": "epg_colombia.json",
     "count": 163,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -60,15 +60,15 @@
     "slug": "costa_rica",
     "file": "epg_costa_rica.json",
     "count": 116,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
     "name": "Dominican",
     "slug": "dominican",
     "file": "epg_dominican.json",
-    "count": 103,
-    "updated": "28-11-0026",
+    "count": 101,
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -76,7 +76,7 @@
     "slug": "ecuador",
     "file": "epg_ecuador.json",
     "count": 89,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -84,7 +84,7 @@
     "slug": "el_salvador",
     "file": "epg_el_salvador.json",
     "count": 368,
-    "updated": "27-11-0026",
+    "updated": "28-11-0026",
     "external": false
   },
   {
@@ -108,7 +108,7 @@
     "slug": "guatemala",
     "file": "epg_guatemala.json",
     "count": 87,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -116,7 +116,7 @@
     "slug": "honduras",
     "file": "epg_honduras.json",
     "count": 105,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -140,7 +140,7 @@
     "slug": "jamaica",
     "file": "epg_jamaica.json",
     "count": 135,
-    "updated": "27-11-0026",
+    "updated": "28-11-0026",
     "external": false
   },
   {
@@ -148,7 +148,7 @@
     "slug": "japan",
     "file": "epg_japan.json",
     "count": 241,
-    "updated": "27-11-0026",
+    "updated": "28-11-0026",
     "external": false
   },
   {
@@ -164,7 +164,7 @@
     "slug": "mexico",
     "file": "epg_mexico.json",
     "count": 267,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -179,7 +179,7 @@
     "name": "Open-EPG Argentina 2",
     "slug": "open_epg_argentina_2",
     "file": "epg_open_epg_argentina_2.json",
-    "count": 152,
+    "count": 151,
     "updated": "Ahora",
     "external": true
   },
@@ -187,7 +187,7 @@
     "name": "Open-EPG Argentina 4",
     "slug": "open_epg_argentina_4",
     "file": "epg_open_epg_argentina_4.json",
-    "count": 160,
+    "count": 161,
     "updated": "Ahora",
     "external": true
   },
@@ -195,7 +195,7 @@
     "name": "Open-EPG Brasil 1",
     "slug": "open_epg_brasil_1",
     "file": "epg_open_epg_brasil_1.json",
-    "count": 592,
+    "count": 591,
     "updated": "Ahora",
     "external": true
   },
@@ -219,7 +219,7 @@
     "name": "Open-EPG Brasil 4",
     "slug": "open_epg_brasil_4",
     "file": "epg_open_epg_brasil_4.json",
-    "count": 146,
+    "count": 152,
     "updated": "Ahora",
     "external": true
   },
@@ -235,7 +235,7 @@
     "name": "Open-EPG Chile 1",
     "slug": "open_epg_chile_1",
     "file": "epg_open_epg_chile_1.json",
-    "count": 141,
+    "count": 140,
     "updated": "Ahora",
     "external": true
   },
@@ -259,7 +259,7 @@
     "name": "Open-EPG México 1",
     "slug": "open_epg_m_xico_1",
     "file": "epg_open_epg_m_xico_1.json",
-    "count": 95,
+    "count": 94,
     "updated": "Ahora",
     "external": true
   },
@@ -291,7 +291,7 @@
     "name": "Open-EPG Uruguay 1",
     "slug": "open_epg_uruguay_1",
     "file": "epg_open_epg_uruguay_1.json",
-    "count": 159,
+    "count": 158,
     "updated": "Ahora",
     "external": true
   },
@@ -308,7 +308,7 @@
     "slug": "panama",
     "file": "epg_panama.json",
     "count": 119,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -316,7 +316,7 @@
     "slug": "paraguay",
     "file": "epg_paraguay.json",
     "count": 89,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -324,23 +324,23 @@
     "slug": "peru",
     "file": "epg_peru.json",
     "count": 175,
-    "updated": "27-11-0026",
+    "updated": "28-11-0026",
     "external": false
   },
   {
     "name": "Puerto Rico",
     "slug": "puerto_rico",
     "file": "epg_puerto_rico.json",
-    "count": 353,
-    "updated": "28-11-0026",
+    "count": 354,
+    "updated": "29-11-0026",
     "external": false
   },
   {
     "name": "Russia",
     "slug": "russia",
     "file": "epg_russia.json",
-    "count": 3423,
-    "updated": "28-11-0026",
+    "count": 3271,
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -348,15 +348,15 @@
     "slug": "spain",
     "file": "epg_spain.json",
     "count": 345,
-    "updated": "27-11-0026",
+    "updated": "28-11-0026",
     "external": false
   },
   {
     "name": "Trinidad",
     "slug": "trinidad",
     "file": "epg_trinidad.json",
-    "count": 184,
-    "updated": "28-11-0026",
+    "count": 197,
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -368,11 +368,19 @@
     "external": false
   },
   {
+    "name": "United States 1",
+    "slug": "united_states_1",
+    "file": "epg_united_states_1.json",
+    "count": 663,
+    "updated": "29-11-0026",
+    "external": false
+  },
+  {
     "name": "United States 10",
     "slug": "united_states_10",
     "file": "epg_united_states_10.json",
-    "count": 821,
-    "updated": "28-11-0026",
+    "count": 206,
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -388,15 +396,15 @@
     "slug": "united_states_2",
     "file": "epg_united_states_2.json",
     "count": 547,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
     "name": "United States 3",
     "slug": "united_states_3",
     "file": "epg_united_states_3.json",
-    "count": 564,
-    "updated": "27-11-0026",
+    "count": 565,
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -404,7 +412,7 @@
     "slug": "united_states_4",
     "file": "epg_united_states_4.json",
     "count": 448,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -412,7 +420,7 @@
     "slug": "united_states_5",
     "file": "epg_united_states_5.json",
     "count": 146,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -420,7 +428,7 @@
     "slug": "united_states_6",
     "file": "epg_united_states_6.json",
     "count": 660,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -428,7 +436,7 @@
     "slug": "united_states_7",
     "file": "epg_united_states_7.json",
     "count": 290,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -436,23 +444,23 @@
     "slug": "united_states_8",
     "file": "epg_united_states_8.json",
     "count": 538,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   },
   {
     "name": "United States 9",
     "slug": "united_states_9",
     "file": "epg_united_states_9.json",
-    "count": 187,
-    "updated": "28-11-0026",
+    "count": 174,
+    "updated": "29-11-0026",
     "external": false
   },
   {
     "name": "Uruguay",
     "slug": "uruguay",
     "file": "epg_uruguay.json",
-    "count": 159,
-    "updated": "28-11-0026",
+    "count": 158,
+    "updated": "29-11-0026",
     "external": false
   },
   {
@@ -460,7 +468,7 @@
     "slug": "venezuela",
     "file": "epg_venezuela.json",
     "count": 148,
-    "updated": "28-11-0026",
+    "updated": "29-11-0026",
     "external": false
   }
 ]
