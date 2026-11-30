@@ -36,6 +36,14 @@ LATINO_MIX_URL = "https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/
 LATINO_PRO_URL = "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/guide.xml.gz"
 IPTV_ORG_PY_URL = "https://iptv-epg.org/files/epg-py.xml"
 IPTV_ORG_AR_URL = "https://iptv-epg.org/files/epg-ar.xml"
+IPTV_ORG_CO_URL = "https://iptv-org.github.io/epg/guides/co.xml.gz"
+IPTV_ORG_CL_URL = "https://iptv-org.github.io/epg/guides/cl.xml.gz"
+IPTV_ORG_PE_URL = "https://iptv-org.github.io/epg/guides/pe.xml.gz"
+EPGSHARE_USA_URL = "https://raw.githubusercontent.com/EPGshare01/XMLTV_EPGs/master/USA.xml.gz"
+EPGSHARE_CANADA_URL = "https://raw.githubusercontent.com/EPGshare01/XMLTV_EPGs/master/Canada.xml.gz"
+EPGSHARE_UK_URL = "https://raw.githubusercontent.com/EPGshare01/XMLTV_EPGs/master/UK.xml.gz"
+EPGSHARE_GERMANY_URL = "https://raw.githubusercontent.com/EPGshare01/XMLTV_EPGs/master/Germany.xml.gz"
+EPGSHARE_FRANCE_URL = "https://raw.githubusercontent.com/EPGshare01/XMLTV_EPGs/master/France.xml.gz"
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE_DIR, "data")
@@ -248,6 +256,14 @@ def run():
         (IPTV_ORG_PY_URL, "IPTV-Org Paraguay"),
         (IPTV_ORG_AR_URL, "IPTV-Org Argentina"),
         (GLOBAL_WORLD_URL, "Internacional Global"),
+        (IPTV_ORG_CO_URL, "IPTV-Org Colombia"),
+        (IPTV_ORG_CL_URL, "IPTV-Org Chile"),
+        (IPTV_ORG_PE_URL, "IPTV-Org Perú"),
+        (EPGSHARE_USA_URL, "EPGshare USA"),
+        (EPGSHARE_CANADA_URL, "EPGshare Canadá"),
+        (EPGSHARE_UK_URL, "EPGshare UK (Europa)"),
+        (EPGSHARE_GERMANY_URL, "EPGshare Alemania (Europa)"),
+        (EPGSHARE_FRANCE_URL, "EPGshare Francia (Europa)"),
         (LATINO_MIX_URL, "Latino Mix"),
         (LATINO_PRO_URL, "Latino Pro"),
         (LATAM_HELMER_URL, "Latino Helmer")
