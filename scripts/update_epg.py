@@ -297,6 +297,7 @@ def run():
 
     print("💾 Compilando resultados finales...")
     final_countries, search_db = [], []
+    global_seen_names = set()
     for src in sources:
         country_slug = re.sub(r'[^a-zA-Z0-9]', '_', src['name']).lower()
         filename = f"epg_{country_slug}.json"
@@ -306,10 +307,14 @@ def run():
             if p['cid'] in chan_map and len(chan_map[p['cid']]['p']) < 15:
                 chan_map[p['cid']]['p'].append({"t": p['t'], "s": p['s'], "e": p['e'], "d": p['d']})
         for cdata in chan_map.values():
+            name_norm = re.sub(r'[^a-z0-9]', '', cdata['n'].lower())
+            if not name_norm: continue
+
             if not cdata['p']:
                 cdata['p'] = [{"t": "Sin programación disponible", "s": datetime.now().strftime("%Y%m%d%H%M%S"), "e": (datetime.now() + timedelta(days=1)).strftime("%Y%m%d%H%M%S"), "d": "No hay programación disponible en este momento."}]
 
-            if not any(existing['id'] == cdata['id'] or existing['n'].lower() == cdata['n'].lower() for existing in country_db):
+            if name_norm not in global_seen_names:
+                global_seen_names.add(name_norm)
                 search_db.append({"id": cdata['id'], "n": cdata['n'], "l": cdata['l'], "c": src['name'], "f": filename, "p": cdata['p'][:3]})
                 cdata['p'].sort(key=lambda x: x['s'])
                 country_db.append(cdata)
@@ -330,19 +335,19 @@ def run():
     GZ_OUTPUT = os.path.join(EPG_DIR, "guide.xml.gz")
     def clean(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
 
-    seen_channels = set()
+    seen_channel_names = set()
     seen_programmes = set()
 
     with gzip.open(GZ_OUTPUT, 'wt', encoding='utf-8', compresslevel=9) as gz:
         gz.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="NovaEPG">\n')
 
-        # 1. Deduplicar Canales
+        # 1. Deduplicar Canales Globalmente
         for src in sources:
             for c in src['channels']:
-                cid = c["id"]
-                if cid not in seen_channels:
-                    seen_channels.add(cid)
-                    gz.write(f'  <channel id="{clean(cid)}"><display-name>{clean(c["name"])}</display-name>')
+                name_norm = re.sub(r'[^a-z0-9]', '', c['name'].lower())
+                if name_norm and name_norm not in seen_channel_names:
+                    seen_channel_names.add(name_norm)
+                    gz.write(f'  <channel id="{clean(c["id"]}"><display-name>{clean(c["name"])}</display-name>')
                     if c["logo"]: gz.write(f'<icon src="{clean(c["logo"])}" />')
                     gz.write('</channel>\n')
 
