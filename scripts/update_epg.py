@@ -306,8 +306,11 @@ def run():
             if p['cid'] in chan_map and len(chan_map[p['cid']]['p']) < 15:
                 chan_map[p['cid']]['p'].append({"t": p['t'], "s": p['s'], "e": p['e'], "d": p['d']})
         for cdata in chan_map.values():
-            search_db.append({"id": cdata['id'], "n": cdata['n'], "l": cdata['l'], "c": src['name'], "f": filename, "p": cdata['p'][:3]})
-            if cdata['p']:
+            if not cdata['p']:
+                cdata['p'] = [{"t": "Sin programación disponible", "s": datetime.now().strftime("%Y%m%d%H%M%S"), "e": (datetime.now() + timedelta(days=1)).strftime("%Y%m%d%H%M%S"), "d": "No hay programación disponible en este momento."}]
+
+            if not any(existing['id'] == cdata['id'] or existing['n'].lower() == cdata['n'].lower() for existing in country_db):
+                search_db.append({"id": cdata['id'], "n": cdata['n'], "l": cdata['l'], "c": src['name'], "f": filename, "p": cdata['p'][:3]})
                 cdata['p'].sort(key=lambda x: x['s'])
                 country_db.append(cdata)
         if country_db:
