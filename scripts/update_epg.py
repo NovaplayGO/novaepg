@@ -30,6 +30,11 @@ OPEN_EPG_BRAZIL3_URL = "https://www.open-epg.com/files/brazil3.xml"
 OPEN_EPG_BRAZIL4_URL = "https://www.open-epg.com/files/brazil4.xml"
 OPEN_EPG_BRAZIL5_URL = "https://www.open-epg.com/files/brazil5.xml"
 FREE_EPG_PY_URL = "https://free-epg.de/api/epg/py.xml.gz"
+FREE_EPG_AR_URL = "https://free-epg.de/api/epg/ar.xml.gz"
+FREE_EPG_BR_URL = "https://free-epg.de/api/epg/br.xml.gz"
+FREE_EPG_CL_URL = "https://free-epg.de/api/epg/cl.xml.gz"
+FREE_EPG_UY_URL = "https://free-epg.de/api/epg/uy.xml.gz"
+FREE_EPG_CO_URL = "https://free-epg.de/api/epg/co.xml.gz"
 GLOBAL_WORLD_URL = "https://iptv-org.github.io/epg/guides/world.xml.gz"
 LATAM_HELMER_URL = "https://raw.githubusercontent.com/HelmerL86/EPG_Latin_America/main/EPG_Latino.xml.gz"
 LATINO_MIX_URL = "https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guia.xml.gz"
@@ -253,6 +258,11 @@ def run():
         (OPEN_EPG_BRAZIL4_URL, "Open-EPG Brasil 4"),
         (OPEN_EPG_BRAZIL5_URL, "Open-EPG Brasil 5"),
         (FREE_EPG_PY_URL, "Free EPG Paraguay"),
+        (FREE_EPG_AR_URL, "Free EPG Argentina"),
+        (FREE_EPG_BR_URL, "Free EPG Brasil"),
+        (FREE_EPG_CL_URL, "Free EPG Chile"),
+        (FREE_EPG_UY_URL, "Free EPG Uruguay"),
+        (FREE_EPG_CO_URL, "Free EPG Colombia"),
         (IPTV_ORG_PY_URL, "IPTV-Org Paraguay"),
         (IPTV_ORG_AR_URL, "IPTV-Org Argentina"),
         (GLOBAL_WORLD_URL, "Internacional Global"),
