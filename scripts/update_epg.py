@@ -347,7 +347,7 @@ def run():
                 name_norm = re.sub(r'[^a-z0-9]', '', c['name'].lower())
                 if name_norm and name_norm not in seen_channel_names:
                     seen_channel_names.add(name_norm)
-                    gz.write(f'  <channel id="{clean(c["id"]}"><display-name>{clean(c["name"])}</display-name>')
+                    gz.write(f'  <channel id="{clean(c["id"])}"><display-name>{clean(c["name"])}</display-name>')
                     if c["logo"]: gz.write(f'<icon src="{clean(c["logo"])}" />')
                     gz.write('</channel>\n')
 
