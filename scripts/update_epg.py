@@ -219,11 +219,11 @@ def run():
     print("🚀 INICIANDO MOTOR NOVA-EPG ULTRA-FAST (v135)...")
     start_time = time.time()
     raw_files = get_files_list()
-    if not raw_files: return
-
-    # FILTRO REGIONAL ESTRICTO: Solo América, España, Rusia y Japón
-    files = [f for f in raw_files if is_allowed_region(f.get('cou', ''))]
-    print(f"🌍 Filtrado regional aplicado: {len(files)} países autorizados (de {len(raw_files)} totales).")
+    files = [f for f in raw_files if is_allowed_region(f.get('cou', ''))] if raw_files else []
+    if files:
+        print(f"🌍 Filtrado regional aplicado: {len(files)} países autorizados (de {len(raw_files)} totales).")
+    else:
+        print("⚠️ Lista dinámica de Open-EPG no disponible. Continuando con todas las fuentes Premium (Flow, Free EPG, IPTV-Org, EPGshare)...")
 
     os.makedirs(TEMP_DIR, exist_ok=True)
     os.makedirs(EPG_DIR, exist_ok=True)
@@ -243,22 +243,6 @@ def run():
     premium_sources = [
         (FLOW_AR_URL, "Flow Argentina"),
         (FLOW_PY_URL, "Flow Paraguay"),
-        (OPEN_EPG_ARGENTINA4_URL, "Open-EPG Argentina 4"),
-        (OPEN_EPG_ARGENTINA2_URL, "Open-EPG Argentina 2"),
-        (OPEN_EPG_URUGUAY2_URL, "Open-EPG Uruguay 2"),
-        (OPEN_EPG_PARAGUAY1_URL, "Open-EPG Paraguay 1"),
-        (OPEN_EPG_PARAGUAY2_URL, "Open-EPG Paraguay 2"),
-        (OPEN_EPG_MEXICO1_URL, "Open-EPG México 1"),
-        (OPEN_EPG_MEXICO2_URL, "Open-EPG México 2"),
-        (OPEN_EPG_URUGUAY_URL, "Open-EPG Uruguay 1"),
-        (OPEN_EPG_CHILE1_URL, "Open-EPG Chile 1"),
-        (OPEN_EPG_CHILE2_URL, "Open-EPG Chile 2"),
-        (OPEN_EPG_SPAIN_URL, "Open-EPG España"),
-        (OPEN_EPG_BRAZIL1_URL, "Open-EPG Brasil 1"),
-        (OPEN_EPG_BRAZIL2_URL, "Open-EPG Brasil 2"),
-        (OPEN_EPG_BRAZIL3_URL, "Open-EPG Brasil 3"),
-        (OPEN_EPG_BRAZIL4_URL, "Open-EPG Brasil 4"),
-        (OPEN_EPG_BRAZIL5_URL, "Open-EPG Brasil 5"),
         (FREE_EPG_PY_URL, "Free EPG Paraguay"),
         (FREE_EPG_AR_URL, "Free EPG Argentina"),
         (FREE_EPG_BR_URL, "Free EPG Brasil"),
