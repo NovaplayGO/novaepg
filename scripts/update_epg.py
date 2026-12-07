@@ -80,11 +80,13 @@ def parse_time(t_str):
 def get_files_list():
     print("📡 Obteniendo lista de archivos de Open-EPG...")
     try:
-        r = session.get(API_FETCH_URL, timeout=30)
-        r.raise_for_status()
-        return r.json()
+        r = session.get(API_FETCH_URL, timeout=15)
+        if r.status_code == 200:
+            return r.json()
+        print(f"⚠️ Open-EPG fetch API retornó HTTP {r.status_code}. Usando lista estática de fallback.")
+        return []
     except Exception as e:
-        print(f"❌ Error al obtener la lista: {e}")
+        print(f"⚠️ Aviso: No se pudo obtener lista dinámica de Open-EPG ({e}). Usando lista estática de fallback.")
         return []
 
 def download_file(url, country):
