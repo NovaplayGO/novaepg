@@ -19,7 +19,7 @@
     "name": "Free EPG Brasil",
     "slug": "free_epg_brasil",
     "file": "epg_free_epg_brasil.json",
-    "count": 471,
+    "count": 463,
     "updated": "Ahora",
     "external": true
   },
@@ -27,7 +27,7 @@
     "name": "Free EPG Chile",
     "slug": "free_epg_chile",
     "file": "epg_free_epg_chile.json",
-    "count": 179,
+    "count": 177,
     "updated": "Ahora",
     "external": true
   },
@@ -51,7 +51,7 @@
     "name": "Free EPG Uruguay",
     "slug": "free_epg_uruguay",
     "file": "epg_free_epg_uruguay.json",
-    "count": 148,
+    "count": 147,
     "updated": "Ahora",
     "external": true
   },
@@ -59,7 +59,7 @@
     "name": "Latino Pro",
     "slug": "latino_pro",
     "file": "epg_latino_pro.json",
-    "count": 1612,
+    "count": 1611,
     "updated": "Ahora",
     "external": true
   },
