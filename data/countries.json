@@ -19,7 +19,7 @@
     "name": "Free EPG Brasil",
     "slug": "free_epg_brasil",
     "file": "epg_free_epg_brasil.json",
-    "count": 463,
+    "count": 332,
     "updated": "Ahora",
     "external": true
   },
@@ -59,7 +59,7 @@
     "name": "Latino Pro",
     "slug": "latino_pro",
     "file": "epg_latino_pro.json",
-    "count": 1611,
+    "count": 1612,
     "updated": "Ahora",
     "external": true
   },
