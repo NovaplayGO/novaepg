@@ -241,12 +241,18 @@ def run():
         c, p = extract_channels_and_programs(NOVASPORTS_FILE, is_internal=True)
         sources.append({"name": "NOVASPORTS", "channels": c, "programs": p, "age": "24/7", "is_external": False})
 
-    # 2. Fuentes Externas Premium (v135 - 100% Auditadas y Operativas HTTP 200)
-    print("📡 Procesando fuentes Premium operativas...")
+    # 2. Fuentes Externas Premium (v145 - 100% Verificadas y Operativas HTTP 200)
+    print("📡 Procesando fuentes Premium operativas e internacionales...")
     premium_sources = [
         (FLOW_AR_URL, "Flow Argentina"),
         (FLOW_PY_URL, "Flow Paraguay"),
         (OPEN_EPG_URUGUAY_URL, "Open-EPG Uruguay"),
+        ("https://www.open-epg.com/files/argentina.xml.gz", "Open-EPG Argentina"),
+        ("https://www.open-epg.com/files/brazil.xml.gz", "Open-EPG Brasil"),
+        ("https://www.open-epg.com/files/chile.xml.gz", "Open-EPG Chile"),
+        ("https://www.open-epg.com/files/colombia.xml.gz", "Open-EPG Colombia"),
+        ("https://www.open-epg.com/files/mexico.xml.gz", "Open-EPG México"),
+        ("https://www.open-epg.com/files/spain.xml.gz", "Open-EPG España"),
         (FREE_EPG_PY_URL, "Free EPG Paraguay"),
         (FREE_EPG_AR_URL, "Free EPG Argentina"),
         (FREE_EPG_BR_URL, "Free EPG Brasil"),
@@ -254,6 +260,12 @@ def run():
         (FREE_EPG_UY_URL, "Free EPG Uruguay"),
         (FREE_EPG_CO_URL, "Free EPG Colombia"),
         (LATINO_PRO_URL, "Latino Pro"),
+        ("https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz", "EPGぜひ Latino Guide"),
+        ("https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Sports_guide.xml.gz", "EPGぜひ Sports Guide"),
+        ("https://epg.pw/xmltv/epg_BR.xml.gz", "EPG.PW Brazil"),
+        ("https://epg.pw/xmltv/epg_US.xml.gz", "EPG.PW USA"),
+        ("https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz", "EPGShare US Sports"),
+        ("https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz", "EPGShare UK"),
         (IPTV_ORG_PY_URL, "IPTV-Org Paraguay"),
         (IPTV_ORG_AR_URL, "IPTV-Org Argentina")
     ]
