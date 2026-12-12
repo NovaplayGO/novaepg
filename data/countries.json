@@ -1,5 +1,29 @@
 [
   {
+    "name": "EPG.PW USA",
+    "slug": "epg_pw_usa",
+    "file": "epg_epg_pw_usa.json",
+    "count": 5292,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "EPGShare UK",
+    "slug": "epgshare_uk",
+    "file": "epg_epgshare_uk.json",
+    "count": 456,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "EPGぜひ Latino Guide",
+    "slug": "epg___latino_guide",
+    "file": "epg_epg___latino_guide.json",
+    "count": 309,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
     "name": "Free EPG Argentina",
     "slug": "free_epg_argentina",
     "file": "epg_free_epg_argentina.json",
@@ -51,7 +75,7 @@
     "name": "Latino Pro",
     "slug": "latino_pro",
     "file": "epg_latino_pro.json",
-    "count": 1612,
+    "count": 1611,
     "updated": "Ahora",
     "external": true
   },
@@ -62,6 +86,54 @@
     "count": 1,
     "updated": "24/7",
     "external": false
+  },
+  {
+    "name": "Open-EPG Argentina",
+    "slug": "open_epg_argentina",
+    "file": "epg_open_epg_argentina.json",
+    "count": 230,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG Brasil",
+    "slug": "open_epg_brasil",
+    "file": "epg_open_epg_brasil.json",
+    "count": 516,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG Chile",
+    "slug": "open_epg_chile",
+    "file": "epg_open_epg_chile.json",
+    "count": 254,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG Colombia",
+    "slug": "open_epg_colombia",
+    "file": "epg_open_epg_colombia.json",
+    "count": 158,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG España",
+    "slug": "open_epg_espa_a",
+    "file": "epg_open_epg_espa_a.json",
+    "count": 549,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG México",
+    "slug": "open_epg_m_xico",
+    "file": "epg_open_epg_m_xico.json",
+    "count": 259,
+    "updated": "Ahora",
+    "external": true
   },
   {
     "name": "Open-EPG Uruguay",
