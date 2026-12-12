@@ -41,6 +41,9 @@ LATINO_MIX_URL = "https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/
 LATINO_PRO_URL = "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/guide.xml.gz"
 IPTV_ORG_PY_URL = "https://iptv-epg.org/files/epg-py.xml"
 IPTV_ORG_AR_URL = "https://iptv-epg.org/files/epg-ar.xml"
+IPTV_ORG_UY_URL = "https://iptv-org.github.io/epg/guides/uy.xml.gz"
+IPTV_ORG_AR_URL_GUIDE = "https://iptv-org.github.io/epg/guides/ar.xml.gz"
+IPTV_ORG_PY_URL_GUIDE = "https://iptv-org.github.io/epg/guides/py.xml.gz"
 IPTV_ORG_CO_URL = "https://iptv-org.github.io/epg/guides/co.xml.gz"
 IPTV_ORG_CL_URL = "https://iptv-org.github.io/epg/guides/cl.xml.gz"
 IPTV_ORG_PE_URL = "https://iptv-org.github.io/epg/guides/pe.xml.gz"
@@ -262,7 +265,10 @@ def run():
         (EPGSHARE_FRANCE_URL, "EPGshare Francia (Europa)"),
         (LATINO_MIX_URL, "Latino Mix"),
         (LATINO_PRO_URL, "Latino Pro"),
-        (LATAM_HELMER_URL, "Latino Helmer")
+        (LATAM_HELMER_URL, "Latino Helmer"),
+        (IPTV_ORG_UY_URL, "IPTV-Org Uruguay"),
+        (IPTV_ORG_AR_URL_GUIDE, "IPTV-Org Argentina (Guide)"),
+        (IPTV_ORG_PY_URL_GUIDE, "IPTV-Org Paraguay (Guide)")
     ]
     
     for url, label in premium_sources:
