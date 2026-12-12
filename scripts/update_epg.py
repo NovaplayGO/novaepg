@@ -241,35 +241,21 @@ def run():
         c, p = extract_channels_and_programs(NOVASPORTS_FILE, is_internal=True)
         sources.append({"name": "NOVASPORTS", "channels": c, "programs": p, "age": "24/7", "is_external": False})
 
-    # 2. Fuentes Externas Premium (v135)
-    print("📡 Procesando fuentes Premium (Flow + Global)...")
+    # 2. Fuentes Externas Premium (v135 - 100% Auditadas y Operativas HTTP 200)
+    print("📡 Procesando fuentes Premium operativas...")
     premium_sources = [
         (FLOW_AR_URL, "Flow Argentina"),
         (FLOW_PY_URL, "Flow Paraguay"),
+        (OPEN_EPG_URUGUAY_URL, "Open-EPG Uruguay"),
         (FREE_EPG_PY_URL, "Free EPG Paraguay"),
         (FREE_EPG_AR_URL, "Free EPG Argentina"),
         (FREE_EPG_BR_URL, "Free EPG Brasil"),
         (FREE_EPG_CL_URL, "Free EPG Chile"),
         (FREE_EPG_UY_URL, "Free EPG Uruguay"),
         (FREE_EPG_CO_URL, "Free EPG Colombia"),
-        (IPTV_ORG_PY_URL, "IPTV-Org Paraguay"),
-        (IPTV_ORG_AR_URL, "IPTV-Org Argentina"),
-        (GLOBAL_WORLD_URL, "Internacional Global"),
-        (IPTV_ORG_CO_URL, "IPTV-Org Colombia"),
-        (IPTV_ORG_CL_URL, "IPTV-Org Chile"),
-        (IPTV_ORG_PE_URL, "IPTV-Org Perú"),
-        (EPGSHARE_USA_URL, "EPGshare USA"),
-        (EPGSHARE_CANADA_URL, "EPGshare Canadá"),
-        (EPGSHARE_UK_URL, "EPGshare UK (Europa)"),
-        (EPGSHARE_GERMANY_URL, "EPGshare Alemania (Europa)"),
-        (EPGSHARE_FRANCE_URL, "EPGshare Francia (Europa)"),
-        (LATINO_MIX_URL, "Latino Mix"),
         (LATINO_PRO_URL, "Latino Pro"),
-        (LATAM_HELMER_URL, "Latino Helmer"),
-        (OPEN_EPG_URUGUAY_URL, "Open-EPG Uruguay"),
-        (IPTV_ORG_UY_URL, "IPTV-Org Uruguay"),
-        (IPTV_ORG_AR_URL_GUIDE, "IPTV-Org Argentina (Guide)"),
-        (IPTV_ORG_PY_URL_GUIDE, "IPTV-Org Paraguay (Guide)")
+        (IPTV_ORG_PY_URL, "IPTV-Org Paraguay"),
+        (IPTV_ORG_AR_URL, "IPTV-Org Argentina")
     ]
     
     for url, label in premium_sources:
