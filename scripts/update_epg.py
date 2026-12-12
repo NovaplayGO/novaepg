@@ -266,6 +266,7 @@ def run():
         (LATINO_MIX_URL, "Latino Mix"),
         (LATINO_PRO_URL, "Latino Pro"),
         (LATAM_HELMER_URL, "Latino Helmer"),
+        (OPEN_EPG_URUGUAY_URL, "Open-EPG Uruguay"),
         (IPTV_ORG_UY_URL, "IPTV-Org Uruguay"),
         (IPTV_ORG_AR_URL_GUIDE, "IPTV-Org Argentina (Guide)"),
         (IPTV_ORG_PY_URL_GUIDE, "IPTV-Org Paraguay (Guide)")
