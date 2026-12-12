@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 API_FETCH_URL = "https://www.open-epg.com/app/epgfetch.php"
 
 # FASE REPARACIÓN (v145): Nuevas fuentes 2026 (Sincronización Global)
-FLOW_AR_URL = "https://epg.lat/files/ar.xml.gz"
+FLOW_AR_URL = "https://epg.lat/ar.xml.gz"
 FLOW_PY_URL = "https://epg.lat/py.xml.gz"
 OPEN_EPG_ARGENTINA4_URL = "https://www.open-epg.com/files/argentina4.xml.gz"
 OPEN_EPG_URUGUAY2_URL = "https://www.open-epg.com/files/uruguay2.xml.gz"
