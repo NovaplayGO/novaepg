@@ -1,25 +1,49 @@
 [
   {
-    "name": "Flow Argentina",
-    "slug": "flow_argentina",
-    "file": "epg_flow_argentina.json",
-    "count": 82,
-    "updated": "Ahora",
-    "external": true
-  },
-  {
-    "name": "IPTV-Org Argentina",
-    "slug": "iptv_org_argentina",
-    "file": "epg_iptv_org_argentina.json",
+    "name": "Free EPG Argentina",
+    "slug": "free_epg_argentina",
+    "file": "epg_free_epg_argentina.json",
     "count": 183,
     "updated": "Ahora",
     "external": true
   },
   {
-    "name": "IPTV-Org Paraguay",
-    "slug": "iptv_org_paraguay",
-    "file": "epg_iptv_org_paraguay.json",
+    "name": "Free EPG Brasil",
+    "slug": "free_epg_brasil",
+    "file": "epg_free_epg_brasil.json",
+    "count": 465,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Chile",
+    "slug": "free_epg_chile",
+    "file": "epg_free_epg_chile.json",
+    "count": 177,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Colombia",
+    "slug": "free_epg_colombia",
+    "file": "epg_free_epg_colombia.json",
+    "count": 179,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Paraguay",
+    "slug": "free_epg_paraguay",
+    "file": "epg_free_epg_paraguay.json",
     "count": 79,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Uruguay",
+    "slug": "free_epg_uruguay",
+    "file": "epg_free_epg_uruguay.json",
+    "count": 147,
     "updated": "Ahora",
     "external": true
   },
@@ -27,7 +51,7 @@
     "name": "Latino Pro",
     "slug": "latino_pro",
     "file": "epg_latino_pro.json",
-    "count": 1621,
+    "count": 1612,
     "updated": "Ahora",
     "external": true
   },
