@@ -1,0 +1,170 @@
+[
+  {
+    "name": "EPG.PW USA",
+    "slug": "epg_pw_usa",
+    "file": "epg_epg_pw_usa.json",
+    "count": 5291,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "EPGShare UK",
+    "slug": "epgshare_uk",
+    "file": "epg_epgshare_uk.json",
+    "count": 456,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "EPGぜひ Latino Guide",
+    "slug": "epg___latino_guide",
+    "file": "epg_epg___latino_guide.json",
+    "count": 309,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "EPGぜひ Sports Guide",
+    "slug": "epg___sports_guide",
+    "file": "epg_epg___sports_guide.json",
+    "count": 2,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Argentina",
+    "slug": "free_epg_argentina",
+    "file": "epg_free_epg_argentina.json",
+    "count": 183,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Brasil",
+    "slug": "free_epg_brasil",
+    "file": "epg_free_epg_brasil.json",
+    "count": 311,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Chile",
+    "slug": "free_epg_chile",
+    "file": "epg_free_epg_chile.json",
+    "count": 177,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Colombia",
+    "slug": "free_epg_colombia",
+    "file": "epg_free_epg_colombia.json",
+    "count": 179,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Paraguay",
+    "slug": "free_epg_paraguay",
+    "file": "epg_free_epg_paraguay.json",
+    "count": 79,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Free EPG Uruguay",
+    "slug": "free_epg_uruguay",
+    "file": "epg_free_epg_uruguay.json",
+    "count": 147,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Latino Pro",
+    "slug": "latino_pro",
+    "file": "epg_latino_pro.json",
+    "count": 1612,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "MASTV_PARAGUAY",
+    "slug": "mastv_paraguay",
+    "file": "epg_mastv_paraguay.json",
+    "count": 1,
+    "updated": "Ahora",
+    "external": false
+  },
+  {
+    "name": "NOVASPORTS",
+    "slug": "novasports",
+    "file": "epg_novasports.json",
+    "count": 1,
+    "updated": "24/7",
+    "external": false
+  },
+  {
+    "name": "Open-EPG Argentina",
+    "slug": "open_epg_argentina",
+    "file": "epg_open_epg_argentina.json",
+    "count": 230,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG Brasil",
+    "slug": "open_epg_brasil",
+    "file": "epg_open_epg_brasil.json",
+    "count": 516,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG Chile",
+    "slug": "open_epg_chile",
+    "file": "epg_open_epg_chile.json",
+    "count": 254,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG Colombia",
+    "slug": "open_epg_colombia",
+    "file": "epg_open_epg_colombia.json",
+    "count": 157,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG España",
+    "slug": "open_epg_espa_a",
+    "file": "epg_open_epg_espa_a.json",
+    "count": 549,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG México",
+    "slug": "open_epg_m_xico",
+    "file": "epg_open_epg_m_xico.json",
+    "count": 259,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "Open-EPG Uruguay",
+    "slug": "open_epg_uruguay",
+    "file": "epg_open_epg_uruguay.json",
+    "count": 258,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "TVMAX",
+    "slug": "tvmax",
+    "file": "epg_tvmax.json",
+    "count": 1,
+    "updated": "Ahora",
+    "external": false
+  }
+]
