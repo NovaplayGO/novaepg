@@ -1,9 +1,17 @@
 [
   {
+    "name": "EPG.PW Brazil",
+    "slug": "epg_pw_brazil",
+    "file": "epg_epg_pw_brazil.json",
+    "count": 290,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
     "name": "EPG.PW USA",
     "slug": "epg_pw_usa",
     "file": "epg_epg_pw_usa.json",
-    "count": 5291,
+    "count": 5293,
     "updated": "Ahora",
     "external": true
   },
@@ -19,63 +27,23 @@
     "name": "EPGぜひ Latino Guide",
     "slug": "epg___latino_guide",
     "file": "epg_epg___latino_guide.json",
-    "count": 309,
+    "count": 334,
     "updated": "Ahora",
     "external": true
   },
   {
-    "name": "EPGぜひ Sports Guide",
-    "slug": "epg___sports_guide",
-    "file": "epg_epg___sports_guide.json",
-    "count": 2,
+    "name": "IPTV-Org Argentina",
+    "slug": "iptv_org_argentina",
+    "file": "epg_iptv_org_argentina.json",
+    "count": 182,
     "updated": "Ahora",
     "external": true
   },
   {
-    "name": "Free EPG Argentina",
-    "slug": "free_epg_argentina",
-    "file": "epg_free_epg_argentina.json",
-    "count": 183,
-    "updated": "Ahora",
-    "external": true
-  },
-  {
-    "name": "Free EPG Brasil",
-    "slug": "free_epg_brasil",
-    "file": "epg_free_epg_brasil.json",
-    "count": 311,
-    "updated": "Ahora",
-    "external": true
-  },
-  {
-    "name": "Free EPG Chile",
-    "slug": "free_epg_chile",
-    "file": "epg_free_epg_chile.json",
-    "count": 177,
-    "updated": "Ahora",
-    "external": true
-  },
-  {
-    "name": "Free EPG Colombia",
-    "slug": "free_epg_colombia",
-    "file": "epg_free_epg_colombia.json",
-    "count": 179,
-    "updated": "Ahora",
-    "external": true
-  },
-  {
-    "name": "Free EPG Paraguay",
-    "slug": "free_epg_paraguay",
-    "file": "epg_free_epg_paraguay.json",
+    "name": "IPTV-Org Paraguay",
+    "slug": "iptv_org_paraguay",
+    "file": "epg_iptv_org_paraguay.json",
     "count": 79,
-    "updated": "Ahora",
-    "external": true
-  },
-  {
-    "name": "Free EPG Uruguay",
-    "slug": "free_epg_uruguay",
-    "file": "epg_free_epg_uruguay.json",
-    "count": 147,
     "updated": "Ahora",
     "external": true
   },
@@ -83,7 +51,7 @@
     "name": "Latino Pro",
     "slug": "latino_pro",
     "file": "epg_latino_pro.json",
-    "count": 1612,
+    "count": 1621,
     "updated": "Ahora",
     "external": true
   },
