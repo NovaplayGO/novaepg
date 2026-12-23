@@ -3,7 +3,7 @@
     "name": "EPG.PW USA",
     "slug": "epg_pw_usa",
     "file": "epg_epg_pw_usa.json",
-    "count": 5292,
+    "count": 5291,
     "updated": "Ahora",
     "external": true
   },
@@ -27,7 +27,7 @@
     "name": "Free EPG Argentina",
     "slug": "free_epg_argentina",
     "file": "epg_free_epg_argentina.json",
-    "count": 183,
+    "count": 137,
     "updated": "Ahora",
     "external": true
   },
@@ -35,7 +35,7 @@
     "name": "Free EPG Brasil",
     "slug": "free_epg_brasil",
     "file": "epg_free_epg_brasil.json",
-    "count": 519,
+    "count": 475,
     "updated": "Ahora",
     "external": true
   },
@@ -43,7 +43,7 @@
     "name": "Free EPG Chile",
     "slug": "free_epg_chile",
     "file": "epg_free_epg_chile.json",
-    "count": 177,
+    "count": 135,
     "updated": "Ahora",
     "external": true
   },
@@ -51,7 +51,7 @@
     "name": "Free EPG Colombia",
     "slug": "free_epg_colombia",
     "file": "epg_free_epg_colombia.json",
-    "count": 179,
+    "count": 141,
     "updated": "Ahora",
     "external": true
   },
@@ -59,7 +59,7 @@
     "name": "Free EPG Paraguay",
     "slug": "free_epg_paraguay",
     "file": "epg_free_epg_paraguay.json",
-    "count": 79,
+    "count": 70,
     "updated": "Ahora",
     "external": true
   },
@@ -67,7 +67,7 @@
     "name": "Free EPG Uruguay",
     "slug": "free_epg_uruguay",
     "file": "epg_free_epg_uruguay.json",
-    "count": 147,
+    "count": 131,
     "updated": "Ahora",
     "external": true
   },
