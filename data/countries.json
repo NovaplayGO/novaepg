@@ -27,7 +27,7 @@
     "name": "Free EPG Argentina",
     "slug": "free_epg_argentina",
     "file": "epg_free_epg_argentina.json",
-    "count": 137,
+    "count": 139,
     "updated": "Ahora",
     "external": true
   },
@@ -43,7 +43,7 @@
     "name": "Free EPG Chile",
     "slug": "free_epg_chile",
     "file": "epg_free_epg_chile.json",
-    "count": 135,
+    "count": 138,
     "updated": "Ahora",
     "external": true
   },
@@ -68,6 +68,22 @@
     "slug": "free_epg_uruguay",
     "file": "epg_free_epg_uruguay.json",
     "count": 131,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "IPTV-Org Argentina",
+    "slug": "iptv_org_argentina",
+    "file": "epg_iptv_org_argentina.json",
+    "count": 74,
+    "updated": "Ahora",
+    "external": true
+  },
+  {
+    "name": "IPTV-Org Paraguay",
+    "slug": "iptv_org_paraguay",
+    "file": "epg_iptv_org_paraguay.json",
+    "count": 24,
     "updated": "Ahora",
     "external": true
   },
@@ -131,7 +147,7 @@
     "name": "Open-EPG España",
     "slug": "open_epg_espa_a",
     "file": "epg_open_epg_espa_a.json",
-    "count": 549,
+    "count": 594,
     "updated": "Ahora",
     "external": true
   },
