@@ -19,7 +19,7 @@
     "name": "EPGぜひ Latino Guide",
     "slug": "epg___latino_guide",
     "file": "epg_epg___latino_guide.json",
-    "count": 309,
+    "count": 310,
     "updated": "Ahora",
     "external": true
   },
@@ -27,7 +27,7 @@
     "name": "Free EPG Argentina",
     "slug": "free_epg_argentina",
     "file": "epg_free_epg_argentina.json",
-    "count": 139,
+    "count": 291,
     "updated": "Ahora",
     "external": true
   },
@@ -35,7 +35,7 @@
     "name": "Free EPG Brasil",
     "slug": "free_epg_brasil",
     "file": "epg_free_epg_brasil.json",
-    "count": 475,
+    "count": 869,
     "updated": "Ahora",
     "external": true
   },
@@ -43,7 +43,7 @@
     "name": "Free EPG Chile",
     "slug": "free_epg_chile",
     "file": "epg_free_epg_chile.json",
-    "count": 138,
+    "count": 320,
     "updated": "Ahora",
     "external": true
   },
@@ -51,7 +51,7 @@
     "name": "Free EPG Colombia",
     "slug": "free_epg_colombia",
     "file": "epg_free_epg_colombia.json",
-    "count": 141,
+    "count": 323,
     "updated": "Ahora",
     "external": true
   },
@@ -59,7 +59,7 @@
     "name": "Free EPG Paraguay",
     "slug": "free_epg_paraguay",
     "file": "epg_free_epg_paraguay.json",
-    "count": 70,
+    "count": 74,
     "updated": "Ahora",
     "external": true
   },
@@ -67,23 +67,7 @@
     "name": "Free EPG Uruguay",
     "slug": "free_epg_uruguay",
     "file": "epg_free_epg_uruguay.json",
-    "count": 131,
-    "updated": "Ahora",
-    "external": true
-  },
-  {
-    "name": "IPTV-Org Argentina",
-    "slug": "iptv_org_argentina",
-    "file": "epg_iptv_org_argentina.json",
-    "count": 74,
-    "updated": "Ahora",
-    "external": true
-  },
-  {
-    "name": "IPTV-Org Paraguay",
-    "slug": "iptv_org_paraguay",
-    "file": "epg_iptv_org_paraguay.json",
-    "count": 24,
+    "count": 328,
     "updated": "Ahora",
     "external": true
   },
@@ -163,7 +147,7 @@
     "name": "Open-EPG Uruguay",
     "slug": "open_epg_uruguay",
     "file": "epg_open_epg_uruguay.json",
-    "count": 258,
+    "count": 259,
     "updated": "Ahora",
     "external": true
   },
