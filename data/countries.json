@@ -1,17 +1,17 @@
 [
   {
-    "name": "EPG.PW USA",
-    "slug": "epg_pw_usa",
-    "file": "epg_epg_pw_usa.json",
-    "count": 5291,
+    "name": "EPGShare UK",
+    "slug": "epgshare_uk",
+    "file": "epg_epgshare_uk.json",
+    "count": 463,
     "updated": "Ahora",
     "external": true
   },
   {
-    "name": "EPGShare UK",
-    "slug": "epgshare_uk",
-    "file": "epg_epgshare_uk.json",
-    "count": 456,
+    "name": "EPGShare US Sports",
+    "slug": "epgshare_us_sports",
+    "file": "epg_epgshare_us_sports.json",
+    "count": 159,
     "updated": "Ahora",
     "external": true
   },
